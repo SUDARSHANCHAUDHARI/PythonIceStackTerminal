@@ -1,6 +1,8 @@
 # PythonIceStackTerminal
 
-**Web version:** (not deployed yet)
+**Web version:** https://icestack-three.sudarshantechlabs.com
+
+**Project page:** https://icestack-py.sudarshantechlabs.com
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
