@@ -41,7 +41,7 @@ function cannot(msg) {
   process.exit(2);
 }
 
-if (!existsSync(page)) cannot(`Twin page not found: ${page}\nCheck out ThreeJSIceStack next to PythonProjects (sudarshan_repos/ThreeJS/).`);
+if (!existsSync(page)) cannot(`Twin page not found: ${page}\nCheck out ThreeJSIceStack at ../../ThreeJS/ThreeJSIceStack, relative to this repository.`);
 for (const f of ['three.module.js', 'cannon-es.js', 'RoundedBoxGeometry.js']) {
   if (!existsSync(join(vendor, f))) cannot(`Missing ${join(vendor, f)}.\nFetch three.js r170 and cannon-es 0.20.0 into that folder as ThreeJSIceStack/AGENTS.md ("Verification") shows.`);
 }
